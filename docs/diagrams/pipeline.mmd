@@ -1,0 +1,15 @@
+flowchart TD
+  A["Sample guides or authorized files"] --> B["Validate · extract · normalize"]
+  B --> C["Deduplicate · split with overlap"]
+  C --> D["Reuse or embed passages"]
+  D --> E[("SQLite + FAISS")]
+  Q["Resolved question"] --> O["Optional ontology expansion"]
+  O --> V["Embed query"]
+  E --> S["Cosine ranking"]
+  V --> S
+  O --> L["Optional BM25"]
+  E --> L
+  L --> R["Reciprocal ranks + optional boost"]
+  S --> R
+  R --> F["Top k · source and similarity checks"]
+  F --> G["Bounded cited excerpts or abstention"]

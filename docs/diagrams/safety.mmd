@@ -1,0 +1,13 @@
+flowchart TD
+  I[Validated input] --> U{Urgent signal}
+  U -->|Yes| A[Encourage immediate human help]
+  U -->|No| J{Injection}
+  J -->|Yes| B[Decline instructions]
+  J -->|No| D{Clinical request}
+  D -->|Yes| C[Explain boundary and refer]
+  D -->|No| Q{Ambiguous}
+  Q -->|Yes| H[Ask for category]
+  Q -->|No| R[Retrieve with provenance checks]
+  R --> E{Evidence}
+  E -->|Insufficient| N[Abstain]
+  E -->|Sufficient| V[Generate and check citations and safety]

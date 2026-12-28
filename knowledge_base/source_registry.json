@@ -1,0 +1,162 @@
+[
+  {
+    "id": "planning",
+    "title": "Build a weekly study plan",
+    "description": "Start with your fixed commitments.",
+    "type": "Markdown",
+    "url": "",
+    "categories": [
+      "StudyPlanningDifficulty"
+    ],
+    "date": "2026-12-22",
+    "verification": "Unverified",
+    "authorization": "Sample",
+    "audience": "Undergraduates",
+    "path": "sample/planning.md",
+    "hash": "40974e8213afae27451cdf0dd3387982c71a20beecdd8886dd33de3816374a62"
+  },
+  {
+    "id": "exams",
+    "title": "Prepare for exams with less stress",
+    "description": "Make a list of exam topics and mark each as familiar or needing practice.",
+    "type": "Markdown",
+    "url": "",
+    "categories": [
+      "ExaminationStress"
+    ],
+    "date": "2026-12-22",
+    "verification": "Unverified",
+    "authorization": "Sample",
+    "audience": "Undergraduates",
+    "path": "sample/exams.md",
+    "hash": "cd5b84c222e624aa8bda4e388532b2d6d8e651e0999b607bd8c0520446a73818"
+  },
+  {
+    "id": "time",
+    "title": "Manage time and procrastination",
+    "description": "For a task you keep postponing, define the smallest visible first step.",
+    "type": "Markdown",
+    "url": "",
+    "categories": [
+      "PoorTimeManagement"
+    ],
+    "date": "2026-12-22",
+    "verification": "Unverified",
+    "authorization": "Sample",
+    "audience": "Undergraduates",
+    "path": "sample/time.md",
+    "hash": "573a73e07b2b6703d98ebd0c3fdb94248019f12c5d6df4f3f57f65cd29a9b00a"
+  },
+  {
+    "id": "workload",
+    "title": "Get back on track with coursework",
+    "description": "List unfinished coursework, due dates and any concepts that feel confusing.",
+    "type": "Markdown",
+    "url": "",
+    "categories": [
+      "AcademicWorkload"
+    ],
+    "date": "2026-12-22",
+    "verification": "Unverified",
+    "authorization": "Sample",
+    "audience": "Undergraduates",
+    "path": "sample/workload.md",
+    "hash": "bb923ecb4766007f1a8d8dd4ae07bbfdd339ae89ca54d2d8e62ae994618e556d"
+  },
+  {
+    "id": "adjustment",
+    "title": "Settle into university life",
+    "description": "Settling into a new campus takes time.",
+    "type": "Markdown",
+    "url": "",
+    "categories": [
+      "UniversityAdjustment"
+    ],
+    "date": "2026-12-22",
+    "verification": "Unverified",
+    "authorization": "Sample",
+    "audience": "Undergraduates",
+    "path": "sample/adjustment.md",
+    "hash": "8a10c3200472c84a489bf9d0f566157c142aa4f95882a64b9438c373cd5fcb38"
+  },
+  {
+    "id": "advising",
+    "title": "Talk with an academic adviser",
+    "description": "Prepare a short overview of your current modules, goals and the decision you need help with.",
+    "type": "Markdown",
+    "url": "",
+    "categories": [
+      "AcademicAdvising"
+    ],
+    "date": "2026-12-22",
+    "verification": "Unverified",
+    "authorization": "Sample",
+    "audience": "Undergraduates",
+    "path": "sample/advising.md",
+    "hash": "067e8586ee3b5ff850065834744635fbad0ef720cce4d5fcc22e123c73ba8976"
+  },
+  {
+    "id": "wellbeing",
+    "title": "Look after your wellbeing",
+    "description": "When things feel overwhelming, pause and name the immediate concern.",
+    "type": "Markdown",
+    "url": "",
+    "categories": [
+      "GeneralWellbeing"
+    ],
+    "date": "2026-12-22",
+    "verification": "Unverified",
+    "authorization": "Sample",
+    "audience": "Undergraduates",
+    "path": "sample/wellbeing.md",
+    "hash": "5fa940db0e59cc02a2d86e7d56c70d90b49e83baa150fbde699fa66fcdd9f226"
+  },
+  {
+    "id": "finance",
+    "title": "Navigate financial concerns",
+    "description": "Make a simple budget listing available funds and essential expenses such as food, transport, rent and study materials.",
+    "type": "Markdown",
+    "url": "",
+    "categories": [
+      "FinancialDifficulty"
+    ],
+    "date": "2026-12-22",
+    "verification": "Unverified",
+    "authorization": "Sample",
+    "audience": "Undergraduates",
+    "path": "sample/finance.md",
+    "hash": "4b8493ed14fdfa0e990a88cd410f8267884279b817dc4cca8234ce55fdc05e41"
+  },
+  {
+    "id": "services",
+    "title": "Find university support services",
+    "description": "Start with your university\u00e2\u20ac\u2122s official student portal or public directory.",
+    "type": "Markdown",
+    "url": "",
+    "categories": [
+      "SupportServiceInquiry"
+    ],
+    "date": "2026-12-22",
+    "verification": "Unverified",
+    "authorization": "Sample",
+    "audience": "Undergraduates",
+    "path": "sample/services.md",
+    "hash": "f5f87ac3548d2dee44a8c234100848a9b99dc54273b512e4060a7273d27701f4"
+  },
+  {
+    "id": "referral",
+    "title": "How to seek professional support",
+    "description": "If you would like professional support, look for counselling or wellbeing information in the official student directory or contact a qualified healthcare professional.",
+    "type": "Markdown",
+    "url": "",
+    "categories": [
+      "CounsellingInquiry"
+    ],
+    "date": "2026-12-22",
+    "verification": "Unverified",
+    "authorization": "Sample",
+    "audience": "Undergraduates",
+    "path": "sample/referral.md",
+    "hash": "6ac004c9ec739158faac344a94c27751931000471e2225db9fc12e94da0358df"
+  }
+]

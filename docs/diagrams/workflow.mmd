@@ -1,0 +1,16 @@
+flowchart TD
+  U[Student turn] --> S{Safety and clarity}
+  S -->|Short circuit| T[Conservative template]
+  S -->|Retrieve| H[Resolve bounded follow-up]
+  H --> M{Mode}
+  M -->|Enhanced| O[SPARQL mappings and expansion]
+  M -->|Ordinary| R[Retrieve and rank]
+  O --> R
+  R --> E{Eligible evidence}
+  E -->|No| A[Explain gap and refer]
+  E -->|Yes| L[Ollama stream]
+  L --> V[Validate complete lines]
+  V --> C[Accepted text or validation notice]
+  T --> UI[Chat and trace]
+  A --> UI
+  C --> UI

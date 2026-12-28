@@ -1,0 +1,14 @@
+flowchart LR
+  UI["Browser<br/>React · Vite"] -->|Local HTTP| API["FastAPI"]
+  UI --> P["Session memory<br/>Opt-in localStorage"]
+  API --> O["RDFLib · NetworkX"]
+  API --> R["Retrieval and chat"]
+  O --> R
+  API --> D["Ingestion"]
+  D --> DB[("SQLite<br/>FAISS + text")]
+  DB --> R
+  R --> L["Ollama<br/>Local models"]
+  D --> L
+  API --> E["Evaluation"]
+  E --> R
+  E --> F["JSON and CSV"]

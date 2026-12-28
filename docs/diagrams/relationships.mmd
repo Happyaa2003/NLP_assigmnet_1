@@ -1,0 +1,11 @@
+flowchart LR
+  S[Student] -->|hasConcern| C[StudentConcern]
+  S -->|supportedBy| R[SupportResource]
+  R -->|hasApplicableAudience| S
+  C -->|recommendsResource| R
+  R -->|addressesConcern| C
+  C -->|relatedTo| C
+  C -->|requiresReferral| F[ReferralService]
+  F -->|providesGuidance| D[GuidanceDocument]
+  F -->|subClassOf| R
+  D -->|subClassOf| R

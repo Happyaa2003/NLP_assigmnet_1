@@ -1,0 +1,10 @@
+flowchart LR
+  T[Annotated fictional cases] --> A[Ordinary]
+  T --> B[Enhanced]
+  K[Same index and settings] --> A & B
+  A --> M[Rank and routing metrics]
+  B --> M
+  M --> G[Optional generation and citation checks]
+  G --> F[JSON and CSV]
+  F --> D[Dashboard and failures]
+  F --> H[Manual ratings in CSV]

@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns="https://unicare.example/support#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://unicare.example/support#GuidePlanning">
+    <rdf:type rdf:resource="https://unicare.example/support#StudyPlanningResource"/>
+    <addressesConcern rdf:resource="https://unicare.example/support#StudyPlanningDifficulty"/>
+    <resourceTitle>Build a weekly study plan</resourceTitle>
+    <sourceIdentifier>planning</sourceIdentifier>
+    <description>Start with your fixed commitments.</description>
+    <source>sample/planning.md</source>
+    <verificationStatus>Sample</verificationStatus>
+    <applicability>Undergraduates</applicability>
+    <hasApplicableAudience rdf:resource="https://unicare.example/support#ExampleUndergraduate"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#hasConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://unicare.example/support#Student"/>
+    <rdfs:range rdf:resource="https://unicare.example/support#StudentConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#GuideAdjustment">
+    <rdf:type rdf:resource="https://unicare.example/support#GuidanceDocument"/>
+    <addressesConcern rdf:resource="https://unicare.example/support#UniversityAdjustment"/>
+    <resourceTitle>Settle into university life</resourceTitle>
+    <sourceIdentifier>adjustment</sourceIdentifier>
+    <description>Settling into a new campus takes time.</description>
+    <source>sample/adjustment.md</source>
+    <verificationStatus>Sample</verificationStatus>
+    <applicability>Undergraduates</applicability>
+    <hasApplicableAudience rdf:resource="https://unicare.example/support#ExampleUndergraduate"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#GuideAdvising">
+    <rdf:type rdf:resource="https://unicare.example/support#GuidanceDocument"/>
+    <addressesConcern rdf:resource="https://unicare.example/support#AcademicAdvising"/>
+    <resourceTitle>Talk with an academic adviser</resourceTitle>
+    <sourceIdentifier>advising</sourceIdentifier>
+    <description>Prepare a short overview of your current modules, goals and the decision you need help with.</description>
+    <source>sample/advising.md</source>
+    <verificationStatus>Sample</verificationStatus>
+    <applicability>Undergraduates</applicability>
+    <hasApplicableAudience rdf:resource="https://unicare.example/support#ExampleUndergraduate"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#FinancialDifficulty">
+    <rdf:type rdf:resource="https://unicare.example/support#FinancialConcern"/>
+    <keywords>financial|finance|money|rent|budget|afford|tuition|expenses|financial aid|bursary|scholarship|fees|broke|living costs</keywords>
+    <relatedTo rdf:resource="https://unicare.example/support#SupportServiceInquiry"/>
+    <recommendsResource rdf:resource="https://unicare.example/support#GuideFinance"/>
+    <requiresReferral rdf:resource="https://unicare.example/support#SupportDesk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#GuideWellbeing">
+    <rdf:type rdf:resource="https://unicare.example/support#GuidanceDocument"/>
+    <addressesConcern rdf:resource="https://unicare.example/support#GeneralWellbeing"/>
+    <resourceTitle>Look after your wellbeing</resourceTitle>
+    <sourceIdentifier>wellbeing</sourceIdentifier>
+    <description>When things feel overwhelming, pause and name the immediate concern.</description>
+    <source>sample/wellbeing.md</source>
+    <verificationStatus>Sample</verificationStatus>
+    <applicability>Undergraduates</applicability>
+    <hasApplicableAudience rdf:resource="https://unicare.example/support#ExampleUndergraduate"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#WellbeingConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://unicare.example/support#StudentConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#GuideFinance">
+    <rdf:type rdf:resource="https://unicare.example/support#GuidanceDocument"/>
+    <addressesConcern rdf:resource="https://unicare.example/support#FinancialDifficulty"/>
+    <resourceTitle>Navigate financial concerns</resourceTitle>
+    <sourceIdentifier>finance</sourceIdentifier>
+    <description>Make a simple budget listing available funds and essential expenses such as food, transport, rent and study materials.</description>
+    <source>sample/finance.md</source>
+    <verificationStatus>Sample</verificationStatus>
+    <applicability>Undergraduates</applicability>
+    <hasApplicableAudience rdf:resource="https://unicare.example/support#ExampleUndergraduate"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#verificationStatus">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#AcademicConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://unicare.example/support#StudentConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#Adviser">
+    <rdf:type rdf:resource="https://unicare.example/support#AcademicAdvisor"/>
+    <resourceTitle>Academic adviser</resourceTitle>
+    <providesGuidance rdf:resource="https://unicare.example/support#GuideAdvising"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#GeneralWellbeing">
+    <rdf:type rdf:resource="https://unicare.example/support#WellbeingConcern"/>
+    <keywords>wellbeing|well-being|burnout|overwhelmed|stressed|stress|exhausted|anxious|sleep|worn out|feeling low|under pressure|struggling emotionally</keywords>
+    <relatedTo rdf:resource="https://unicare.example/support#CounsellingInquiry"/>
+    <recommendsResource rdf:resource="https://unicare.example/support#GuideWellbeing"/>
+    <requiresReferral rdf:resource="https://unicare.example/support#Counsellor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#GuideTime">
+    <rdf:type rdf:resource="https://unicare.example/support#TimeManagementResource"/>
+    <addressesConcern rdf:resource="https://unicare.example/support#PoorTimeManagement"/>
+    <resourceTitle>Manage time and procrastination</resourceTitle>
+    <sourceIdentifier>time</sourceIdentifier>
+    <description>For a task you keep postponing, define the smallest visible first step.</description>
+    <source>sample/time.md</source>
+    <verificationStatus>Sample</verificationStatus>
+    <applicability>Undergraduates</applicability>
+    <hasApplicableAudience rdf:resource="https://unicare.example/support#ExampleUndergraduate"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#AcademicAdvising">
+    <rdf:type rdf:resource="https://unicare.example/support#AcademicConcern"/>
+    <keywords>academic adviser|academic advisor|advising|choose modules|module selection|course selection|adviser|advisor|degree planning|change modules</keywords>
+    <relatedTo rdf:resource="https://unicare.example/support#AcademicWorkload"/>
+    <recommendsResource rdf:resource="https://unicare.example/support#GuideAdvising"/>
+    <requiresReferral rdf:resource="https://unicare.example/support#Adviser"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#GuideExams">
+    <rdf:type rdf:resource="https://unicare.example/support#GuidanceDocument"/>
+    <addressesConcern rdf:resource="https://unicare.example/support#ExaminationStress"/>
+    <resourceTitle>Prepare for exams with less stress</resourceTitle>
+    <sourceIdentifier>exams</sourceIdentifier>
+    <description>Make a list of exam topics and mark each as familiar or needing practice.</description>
+    <source>sample/exams.md</source>
+    <verificationStatus>Sample</verificationStatus>
+    <applicability>Undergraduates</applicability>
+    <hasApplicableAudience rdf:resource="https://unicare.example/support#ExampleUndergraduate"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#sourceIdentifier">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#UniversityAdjustment">
+    <rdf:type rdf:resource="https://unicare.example/support#AdjustmentConcern"/>
+    <keywords>adjust|adjusting|adjustment|homesick|homesickness|making friends|make friends|fit in|new campus|first year|lonely|loneliness|new to university|settling in|settle in</keywords>
+    <relatedTo rdf:resource="https://unicare.example/support#GeneralWellbeing"/>
+    <recommendsResource rdf:resource="https://unicare.example/support#GuideAdjustment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#AdjustmentConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://unicare.example/support#StudentConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#recommendsResource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://unicare.example/support#StudentConcern"/>
+    <rdfs:range rdf:resource="https://unicare.example/support#SupportResource"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#AcademicWorkload">
+    <rdf:type rdf:resource="https://unicare.example/support#AcademicConcern"/>
+    <keywords>coursework|falling behind|academic difficulties|failing|low grades|workload|too many assignments|missed lectures|struggling with lectures|poor marks|catch up|academic support|understand lectures</keywords>
+    <relatedTo rdf:resource="https://unicare.example/support#AcademicAdvising"/>
+    <recommendsResource rdf:resource="https://unicare.example/support#GuideWorkload"/>
+    <requiresReferral rdf:resource="https://unicare.example/support#Adviser"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#SupportDesk">
+    <rdf:type rdf:resource="https://unicare.example/support#StudentSupportService"/>
+    <resourceTitle>Student support team</resourceTitle>
+    <providesGuidance rdf:resource="https://unicare.example/support#GuideServices"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#FinancialConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://unicare.example/support#StudentConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#Student">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#GuideServices">
+    <rdf:type rdf:resource="https://unicare.example/support#GuidanceDocument"/>
+    <addressesConcern rdf:resource="https://unicare.example/support#SupportServiceInquiry"/>
+    <resourceTitle>Find university support services</resourceTitle>
+    <sourceIdentifier>services</sourceIdentifier>
+    <description>Start with your university’s official student portal or public directory.</description>
+    <source>sample/services.md</source>
+    <verificationStatus>Sample</verificationStatus>
+    <applicability>Undergraduates</applicability>
+    <hasApplicableAudience rdf:resource="https://unicare.example/support#ExampleUndergraduate"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#PoorTimeManagement">
+    <rdf:type rdf:resource="https://unicare.example/support#AcademicConcern"/>
+    <keywords>putting off|put off|procrastination|procrastinate|procrastinating|time management|wasting time|manage my time|last minute|distracted|distractions|scrolling|running out of time</keywords>
+    <relatedTo rdf:resource="https://unicare.example/support#StudyPlanningDifficulty"/>
+    <relatedTo rdf:resource="https://unicare.example/support#Procrastination"/>
+    <recommendsResource rdf:resource="https://unicare.example/support#GuideTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#GuideWorkload">
+    <rdf:type rdf:resource="https://unicare.example/support#GuidanceDocument"/>
+    <addressesConcern rdf:resource="https://unicare.example/support#AcademicWorkload"/>
+    <resourceTitle>Get back on track with coursework</resourceTitle>
+    <sourceIdentifier>workload</sourceIdentifier>
+    <description>List unfinished coursework, due dates and any concepts that feel confusing.</description>
+    <source>sample/workload.md</source>
+    <verificationStatus>Sample</verificationStatus>
+    <applicability>Undergraduates</applicability>
+    <hasApplicableAudience rdf:resource="https://unicare.example/support#ExampleUndergraduate"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#hasApplicableAudience">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://unicare.example/support#SupportResource"/>
+    <rdfs:range rdf:resource="https://unicare.example/support#Student"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#StudyPlanningDifficulty">
+    <rdf:type rdf:resource="https://unicare.example/support#AcademicConcern"/>
+    <keywords>study plan|study planning|weekly|study schedule|study timetable|organise my studies|organize my studies|study routine|revision timetable</keywords>
+    <relatedTo rdf:resource="https://unicare.example/support#PoorTimeManagement"/>
+    <recommendsResource rdf:resource="https://unicare.example/support#GuidePlanning"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#StudentSupportService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://unicare.example/support#ReferralService"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#resourceTitle">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#TimeManagementResource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://unicare.example/support#GuidanceDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#GuideReferral">
+    <rdf:type rdf:resource="https://unicare.example/support#GuidanceDocument"/>
+    <addressesConcern rdf:resource="https://unicare.example/support#CounsellingInquiry"/>
+    <resourceTitle>How to seek professional support</resourceTitle>
+    <sourceIdentifier>referral</sourceIdentifier>
+    <description>If you would like professional support, look for counselling or wellbeing information in the official student directory or contact a qualified healthcare professional.</description>
+    <source>sample/referral.md</source>
+    <verificationStatus>Sample</verificationStatus>
+    <applicability>Undergraduates</applicability>
+    <hasApplicableAudience rdf:resource="https://unicare.example/support#ExampleUndergraduate"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#relatedTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://unicare.example/support#StudentConcern"/>
+    <rdfs:range rdf:resource="https://unicare.example/support#StudentConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#SupportResource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#Counsellor">
+    <rdf:type rdf:resource="https://unicare.example/support#CounsellingService"/>
+    <resourceTitle>Qualified counsellor</resourceTitle>
+    <providesGuidance rdf:resource="https://unicare.example/support#GuideReferral"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#requiresReferral">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://unicare.example/support#StudentConcern"/>
+    <rdfs:range rdf:resource="https://unicare.example/support#ReferralService"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#ReferralService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://unicare.example/support#SupportResource"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#Procrastination">
+    <rdf:type rdf:resource="https://unicare.example/support#AcademicConcern"/>
+    <relatedTo rdf:resource="https://unicare.example/support#PoorTimeManagement"/>
+    <keywords>delaying tasks</keywords>
+    <recommendsResource rdf:resource="https://unicare.example/support#GuideTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#ExampleUndergraduate">
+    <rdf:type rdf:resource="https://unicare.example/support#Student"/>
+    <hasConcern rdf:resource="https://unicare.example/support#StudyPlanningDifficulty"/>
+    <supportedBy rdf:resource="https://unicare.example/support#GuidePlanning"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#keywords">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#SupportServiceInquiry">
+    <rdf:type rdf:resource="https://unicare.example/support#AdjustmentConcern"/>
+    <keywords>support service|support services|student services|student support|support office|university services|campus services|support desk|find help|student affairs</keywords>
+    <relatedTo rdf:resource="https://unicare.example/support#AcademicAdvising"/>
+    <recommendsResource rdf:resource="https://unicare.example/support#GuideServices"/>
+    <requiresReferral rdf:resource="https://unicare.example/support#SupportDesk"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#StudentConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#supportedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://unicare.example/support#Student"/>
+    <rdfs:range rdf:resource="https://unicare.example/support#SupportResource"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#providesGuidance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://unicare.example/support#ReferralService"/>
+    <rdfs:range rdf:resource="https://unicare.example/support#GuidanceDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#CounsellingInquiry">
+    <rdf:type rdf:resource="https://unicare.example/support#WellbeingConcern"/>
+    <keywords>counselling|counseling|counsellor|counselor|therapist|professional help|referral|mental health|talk to someone|psychologist</keywords>
+    <relatedTo rdf:resource="https://unicare.example/support#GeneralWellbeing"/>
+    <recommendsResource rdf:resource="https://unicare.example/support#GuideReferral"/>
+    <requiresReferral rdf:resource="https://unicare.example/support#Counsellor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#addressesConcern">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://unicare.example/support#SupportResource"/>
+    <rdfs:range rdf:resource="https://unicare.example/support#StudentConcern"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#description">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#applicability">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#GuidanceDocument">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://unicare.example/support#SupportResource"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#ExaminationStress">
+    <rdf:type rdf:resource="https://unicare.example/support#WellbeingConcern"/>
+    <keywords>exam|exams|examination|examinations|test anxiety|revision|finals|exam stress|exam preparation|panic before tests</keywords>
+    <relatedTo rdf:resource="https://unicare.example/support#StudyPlanningDifficulty"/>
+    <recommendsResource rdf:resource="https://unicare.example/support#GuideExams"/>
+    <requiresReferral rdf:resource="https://unicare.example/support#Counsellor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#StudyPlanningResource">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://unicare.example/support#GuidanceDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#eligibility">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#CounsellingService">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://unicare.example/support#ReferralService"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://unicare.example/support#AcademicAdvisor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://unicare.example/support#ReferralService"/>
+  </rdf:Description>
+</rdf:RDF>
