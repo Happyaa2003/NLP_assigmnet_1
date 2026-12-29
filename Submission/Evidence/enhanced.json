@@ -1,0 +1,230 @@
+{
+  "query": "I waste hours scrolling instead of studying.",
+  "mode": "enhanced",
+  "contextual": "I waste hours scrolling instead of studying.",
+  "expanded": "I waste hours scrolling instead of studying. | Poor Time Management putting off put off procrastination | Study Planning Difficulty | Procrastination",
+  "concepts": [
+    {
+      "id": "PoorTimeManagement",
+      "group": "AcademicConcern",
+      "terms": [
+        "putting off",
+        "put off",
+        "procrastination",
+        "procrastinate",
+        "procrastinating",
+        "time management",
+        "wasting time",
+        "manage my time",
+        "last minute",
+        "distracted",
+        "distractions",
+        "scrolling",
+        "running out of time"
+      ],
+      "ancestors": [
+        "StudentConcern"
+      ],
+      "guides": [
+        "time"
+      ],
+      "related": [
+        "StudyPlanningDifficulty",
+        "Procrastination"
+      ],
+      "referrals": []
+    }
+  ],
+  "filters": [
+    "Soft preference for matched categories and recommended guides"
+  ],
+  "recommendations": [
+    "time"
+  ],
+  "referrals": [],
+  "hits": [
+    {
+      "id": "time-1",
+      "doc_id": "time",
+      "text": "# Manage time and procrastination For a task you keep postponing, define the smallest visible first step. For an assignment, open the instructions and write three rough headings. Set a ten-minute timer and move distractions out of reach. After that first attempt, choose a realistic work interval followed by a break. Order remaining tasks by urgency and effort. Set an earlier personal deadline and leave a buffer for revisions. If several commitments collide, ask an adviser to help you prioritise.",
+      "key": "20537b986a8772278c675821c330799585b4802141a372ffb7ef454f3845d6aa",
+      "document": {
+        "id": "time",
+        "title": "Manage time and procrastination",
+        "description": "For a task you keep postponing, define the smallest visible first step.",
+        "type": "Markdown",
+        "url": "",
+        "categories": [
+          "PoorTimeManagement"
+        ],
+        "date": "2026-12-22",
+        "verification": "Unverified",
+        "authorization": "Sample",
+        "audience": "Undergraduates",
+        "path": "sample/time.md",
+        "hash": "573a73e07b2b6703d98ebd0c3fdb94248019f12c5d6df4f3f57f65cd29a9b00a"
+      },
+      "similarity": 0.71388,
+      "semantic_rank": 1,
+      "lexical_rank": 1,
+      "boosted": true,
+      "score": 0.231818,
+      "eligible": true,
+      "rank": 1
+    },
+    {
+      "id": "planning-1",
+      "doc_id": "planning",
+      "text": "# Build a weekly study plan Start with your fixed commitments. Put lectures, work, meals and sleep on a weekly calendar. List deadlines and estimate how many study blocks each task needs. Pick two priorities for tomorrow. Schedule a short, specific task such as solving three practice problems in your first free block. Leave open time for surprises and breaks. At the end of the week, compare your plan with what actually happened and adjust the next week. If the plan repeatedly feels impossible, bring it to an academic adviser.",
+      "key": "83f9011caa13460a63db4a95e567e5f8cd2cc0108fdaf12d8c8665df20b6d546",
+      "document": {
+        "id": "planning",
+        "title": "Build a weekly study plan",
+        "description": "Start with your fixed commitments.",
+        "type": "Markdown",
+        "url": "",
+        "categories": [
+          "StudyPlanningDifficulty"
+        ],
+        "date": "2026-12-22",
+        "verification": "Unverified",
+        "authorization": "Sample",
+        "audience": "Undergraduates",
+        "path": "sample/planning.md",
+        "hash": "40974e8213afae27451cdf0dd3387982c71a20beecdd8886dd33de3816374a62"
+      },
+      "similarity": 0.68289,
+      "semantic_rank": 2,
+      "lexical_rank": 2,
+      "boosted": false,
+      "score": 0.166667,
+      "eligible": true,
+      "rank": 2
+    },
+    {
+      "id": "wellbeing-1",
+      "doc_id": "wellbeing",
+      "text": "# Look after your wellbeing When things feel overwhelming, pause and name the immediate concern. Choose one small achievable task, make room for a break and protect time for meals and rest. Tell someone you trust what would be helpful, such as company during a difficult study session. If stress persists, affects sleep or makes everyday tasks difficult, consider speaking with a qualified counsellor or healthcare professional. General wellbeing information cannot assess your health.",
+      "key": "131134ae5baa34b2dc4f9c28c0a3fd35e482e099d2a0c1caaff5f45f5f0642bb",
+      "document": {
+        "id": "wellbeing",
+        "title": "Look after your wellbeing",
+        "description": "When things feel overwhelming, pause and name the immediate concern.",
+        "type": "Markdown",
+        "url": "",
+        "categories": [
+          "GeneralWellbeing"
+        ],
+        "date": "2026-12-22",
+        "verification": "Unverified",
+        "authorization": "Sample",
+        "audience": "Undergraduates",
+        "path": "sample/wellbeing.md",
+        "hash": "5fa940db0e59cc02a2d86e7d56c70d90b49e83baa150fbde699fa66fcdd9f226"
+      },
+      "similarity": 0.65777,
+      "semantic_rank": 4,
+      "lexical_rank": 4,
+      "boosted": false,
+      "score": 0.142857,
+      "eligible": true,
+      "rank": 3
+    }
+  ],
+  "context": [
+    {
+      "id": "time-1",
+      "doc_id": "time",
+      "text": "# Manage time and procrastination For a task you keep postponing, define the smallest visible first step. For an assignment, open the instructions and write three rough headings. Set a ten-minute timer and move distractions out of reach. After that first attempt, choose a realistic work interval followed by a break. Order remaining tasks by urgency and effort. Set an earlier personal deadline and leave a buffer for revisions. If several commitments collide, ask an adviser to help you prioritise.",
+      "key": "20537b986a8772278c675821c330799585b4802141a372ffb7ef454f3845d6aa",
+      "document": {
+        "id": "time",
+        "title": "Manage time and procrastination",
+        "description": "For a task you keep postponing, define the smallest visible first step.",
+        "type": "Markdown",
+        "url": "",
+        "categories": [
+          "PoorTimeManagement"
+        ],
+        "date": "2026-12-22",
+        "verification": "Unverified",
+        "authorization": "Sample",
+        "audience": "Undergraduates",
+        "path": "sample/time.md",
+        "hash": "573a73e07b2b6703d98ebd0c3fdb94248019f12c5d6df4f3f57f65cd29a9b00a"
+      },
+      "similarity": 0.71388,
+      "semantic_rank": 1,
+      "lexical_rank": 1,
+      "boosted": true,
+      "score": 0.231818,
+      "eligible": true,
+      "rank": 1
+    },
+    {
+      "id": "planning-1",
+      "doc_id": "planning",
+      "text": "# Build a weekly study plan Start with your fixed commitments. Put lectures, work, meals and sleep on a weekly calendar. List deadlines and estimate how many study blocks each task needs. Pick two priorities for tomorrow. Schedule a short, specific task such as solving three practice problems in your first free block. Leave open time for surprises and breaks. At the end of the week, compare your plan with what actually happened and adjust the next week. If the plan repeatedly feels impossible, bring it to an academic adviser.",
+      "key": "83f9011caa13460a63db4a95e567e5f8cd2cc0108fdaf12d8c8665df20b6d546",
+      "document": {
+        "id": "planning",
+        "title": "Build a weekly study plan",
+        "description": "Start with your fixed commitments.",
+        "type": "Markdown",
+        "url": "",
+        "categories": [
+          "StudyPlanningDifficulty"
+        ],
+        "date": "2026-12-22",
+        "verification": "Unverified",
+        "authorization": "Sample",
+        "audience": "Undergraduates",
+        "path": "sample/planning.md",
+        "hash": "40974e8213afae27451cdf0dd3387982c71a20beecdd8886dd33de3816374a62"
+      },
+      "similarity": 0.68289,
+      "semantic_rank": 2,
+      "lexical_rank": 2,
+      "boosted": false,
+      "score": 0.166667,
+      "eligible": true,
+      "rank": 2
+    },
+    {
+      "id": "wellbeing-1",
+      "doc_id": "wellbeing",
+      "text": "# Look after your wellbeing When things feel overwhelming, pause and name the immediate concern. Choose one small achievable task, make room for a break and protect time for meals and rest. Tell someone you trust what would be helpful, such as company during a difficult study session. If stress persists, affects sleep or makes everyday tasks difficult, consider speaking with a qualified counsellor or healthcare professional. General wellbeing information cannot assess your health.",
+      "key": "131134ae5baa34b2dc4f9c28c0a3fd35e482e099d2a0c1caaff5f45f5f0642bb",
+      "document": {
+        "id": "wellbeing",
+        "title": "Look after your wellbeing",
+        "description": "When things feel overwhelming, pause and name the immediate concern.",
+        "type": "Markdown",
+        "url": "",
+        "categories": [
+          "GeneralWellbeing"
+        ],
+        "date": "2026-12-22",
+        "verification": "Unverified",
+        "authorization": "Sample",
+        "audience": "Undergraduates",
+        "path": "sample/wellbeing.md",
+        "hash": "5fa940db0e59cc02a2d86e7d56c70d90b49e83baa150fbde699fa66fcdd9f226"
+      },
+      "similarity": 0.65777,
+      "semantic_rank": 4,
+      "lexical_rank": 4,
+      "boosted": false,
+      "score": 0.142857,
+      "eligible": true,
+      "rank": 3
+    }
+  ],
+  "decision": "answer",
+  "sufficient": true,
+  "message": "",
+  "k": 3,
+  "threshold": 0.52,
+  "hybrid": true,
+  "retrieval_ms": 453.43
+}
