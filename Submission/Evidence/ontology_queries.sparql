@@ -1,6 +1,0 @@
-PREFIX : <https://unicare.example/support#>
-SELECT ?concern ?type ?terms ?related ?guide ?referral WHERE {
-  ?concern a ?type ; :keywords ?terms ; :recommendsResource/:sourceIdentifier ?guide .
-  OPTIONAL { ?concern :relatedTo ?related }
-  OPTIONAL { ?concern :requiresReferral/:resourceTitle ?referral }
-}
